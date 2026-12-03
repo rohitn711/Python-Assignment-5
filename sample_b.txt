@@ -1,0 +1,3 @@
+--- Content from File B ---
+Always close files or use a with-statement.
+Practice makes file handling effortless.

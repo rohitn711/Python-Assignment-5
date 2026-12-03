@@ -1,0 +1,3 @@
+--- Content from File A ---
+Python supports clean file operations.
+Learning step by step builds confidence.

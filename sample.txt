@@ -1,0 +1,5 @@
+Python programming is fun and powerful!
+Python 3.13 makes file handling simple.
+Practice coding every day to build strong fundamentals.
+Reading and writing files is essential in Python!
+Keep learning, stay curious @2026!
